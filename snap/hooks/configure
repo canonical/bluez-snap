@@ -30,3 +30,19 @@ if [ -z "$value" ]; then
     snapctl set debug.enable="$value"
 fi
 switch_debug_enable "$value"
+
+# reverse-service-discovery is optional: when unset, BlueZ defaults apply.
+rsd=$(snapctl get reverse-service-discovery)
+RSD_FILE=$SNAP_DATA/.reverse_service_discovery
+case "$rsd" in
+    "")
+        rm -f "$RSD_FILE" "$SNAP_DATA"/.main.conf.generated
+        ;;
+    true|false)
+        echo "$rsd" > "$RSD_FILE"
+        ;;
+    *)
+        echo "reverse-service-discovery must be true or false" >&2
+        exit 1
+        ;;
+esac

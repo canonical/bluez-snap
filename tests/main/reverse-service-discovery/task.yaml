@@ -1,0 +1,28 @@
+summary: Verify that ReverseServiceDiscovery can be configured
+
+restore: |
+  snap unset bluez reverse-service-discovery || true
+  snap restart bluez
+
+execute: |
+  . "$SYSTEMSNAPSTESTLIB"/utilities.sh
+
+  # Unset by default, BlueZ defaults apply
+  test -z "$(snap get bluez reverse-service-discovery)"
+  pgrep --full "bluetoothd -E$"
+
+  snap set bluez reverse-service-discovery=false
+  snap restart bluez
+  wait_for_systemd_service snap.bluez.bluez
+  pgrep --full "bluetoothd -E -f /var/snap/bluez/.*/.main.conf.generated$"
+  grep -q "^ReverseServiceDiscovery=false$" /var/snap/bluez/current/.main.conf.generated
+
+  # Invalid values are rejected
+  if snap set bluez reverse-service-discovery=maybe; then
+      exit 1
+  fi
+
+  snap unset bluez reverse-service-discovery
+  snap restart bluez
+  wait_for_systemd_service snap.bluez.bluez
+  pgrep --full "bluetoothd -E$"
