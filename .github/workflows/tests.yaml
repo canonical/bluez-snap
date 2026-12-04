@@ -2,6 +2,9 @@ name: Spread tests
 
 on: pull_request
 
+permissions:
+  contents: read
+
 jobs:
   build:
     # self-hosted runner so we can access gce from external repos
@@ -13,5 +16,3 @@ jobs:
         uses: snapcore/system-snaps-cicd-tools/action-test@main
         with:
           spread_suites: "openstack:"
-          # TODO: remove this filter when snapd 2.64 is released
-          architectures: arm64,amd64,armhf
