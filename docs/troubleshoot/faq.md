@@ -105,5 +105,4 @@ $ sudo snap set bluez reverse-service-discovery=false
 $ sudo snap restart bluez
 ```
 
-Valid values are `true` and `false`. Unsetting the option
-(`sudo snap unset bluez reverse-service-discovery`) restores the BlueZ default.
+Valid values are `true` and `false`. Unsetting the option and restarting the snap (`sudo snap unset bluez reverse-service-discovery` followed by `sudo snap restart bluez`) restores the BlueZ default.
