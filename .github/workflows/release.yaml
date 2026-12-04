@@ -2,6 +2,9 @@ name: Release snap
 
 on: workflow_dispatch
 
+permissions:
+  contents: write
+
 jobs:
   build_release:
     runs-on: [self-hosted, x64, linux, spread-enabled]
@@ -12,6 +15,3 @@ jobs:
           LP_CREDENTIALS: ${{ secrets.LP_CREDENTIALS }}
           SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
         uses: snapcore/system-snaps-cicd-tools/action-release@main
-        with:
-          # TODO: remove this filter when snapd 2.64 is released
-          architectures: arm64,amd64,armhf
