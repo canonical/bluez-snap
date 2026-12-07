@@ -24,6 +24,18 @@ switch_debug_enable() {
     fi
 }
 
+# Validate before applying anything: snapd rolls back the configuration
+# when this hook fails, but not the files written below.
+rsd=$(snapctl get reverse-service-discovery)
+case "$rsd" in
+    ""|true|false)
+        ;;
+    *)
+        echo "reverse-service-discovery must be true or false" >&2
+        exit 1
+        ;;
+esac
+
 value=$(snapctl get debug.enable)
 if [ -z "$value" ]; then
     value="false"
@@ -32,17 +44,9 @@ fi
 switch_debug_enable "$value"
 
 # reverse-service-discovery is optional: when unset, BlueZ defaults apply.
-rsd=$(snapctl get reverse-service-discovery)
 RSD_FILE=$SNAP_DATA/.reverse_service_discovery
-case "$rsd" in
-    "")
-        rm -f "$RSD_FILE" "$SNAP_DATA"/.main.conf.generated
-        ;;
-    true|false)
-        echo "$rsd" > "$RSD_FILE"
-        ;;
-    *)
-        echo "reverse-service-discovery must be true or false" >&2
-        exit 1
-        ;;
-esac
+if [ -z "$rsd" ]; then
+    rm -f "$RSD_FILE" "$SNAP_DATA"/.main.conf.generated
+else
+    echo "$rsd" > "$RSD_FILE"
+fi

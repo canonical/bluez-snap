@@ -17,10 +17,12 @@ execute: |
   pgrep --full "bluetoothd -E -f /var/snap/bluez/.*/.main.conf.generated$"
   grep -q "^ReverseServiceDiscovery=false$" /var/snap/bluez/current/.main.conf.generated
 
-  # Invalid values are rejected
-  if snap set bluez reverse-service-discovery=maybe; then
+  # Invalid values are rejected without applying other options
+  if snap set bluez debug.enable=true reverse-service-discovery=maybe; then
       exit 1
   fi
+  test ! -e /var/snap/bluez/current/.debug_enabled
+  grep -q "^false$" /var/snap/bluez/current/.reverse_service_discovery
 
   snap unset bluez reverse-service-discovery
   snap restart bluez
