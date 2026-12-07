@@ -1,3 +1,94 @@
+2026-12-07 bluez 5.72-3
+
+  [ alfonsosanchezbeato <alfonso.sanchez-beato@canonical.com> ]
+  * docs: several updates to documentation
+    Merge pull request #21 from canonical/update-docs
+
+  [ Philip Meulengracht <the_meulengracht@hotmail.com> ]
+  * snapcraft: switch to -updates pocket
+    Merge pull request #18 from Meulengracht/snap-24
+
+  [ Changes in primed packages ]
+  
+  bluez, bluez-hcidump (built from bluez) updated from 5.72-0ubuntu5 to 5.72-0ubuntu5.8:
+  
+    bluez (5.72-0ubuntu5.8) noble-security; urgency=medium
+  
+      * SECURITY REGRESSION: loading of cached A2DP remote SEPs broken by the
+        CVE-2026-19774 fix (LP: #2170509)
+        - debian/patches/regression-a2dp-sep-cache.patch: a2dp: Fix loading of
+          remote SEP from cache in profiles/audio/a2dp.c.
+  
+     -- Allen Huang <allen.huang@canonical.com>  Tue, 13 Oct 2026 11:28:01 +0100
+  
+    bluez (5.72-0ubuntu5.7) noble-security; urgency=medium
+  
+      * SECURITY UPDATE: stack-based buffer overflow
+        - debian/patches/CVE-2026-19774.patch: a2dp: Fix handling of codec
+          capability storage in profiles/audio/a2dp.c.
+        - CVE-2026-19774
+      * SECURITY UPDATE: out-of-bounds read
+        - debian/patches/CVE-2026-75032_1.patch: avrcp: Fix Out-of-Bounds Read in
+          AVRCP GetFolderItems parsing in profiles/audio/avrcp.c.
+        - debian/patches/CVE-2026-75032_2.patch: avrcp: Fix media/folder name not
+          being set in profiles/audio/avrcp.c.
+        - CVE-2026-75032
+      * SECURITY UPDATE: type confusion
+        - debian/patches/CVE-2026-80185.patch: sdp-xml: Fix crash caused by type
+          confusion when parsing crafted SDP XML in src/sdp-xml.c.
+        - CVE-2026-80185
+      * SECURITY UPDATE: stack-based buffer overflow
+        - debian/patches/CVE-2026-80186.patch: eir: Fix stack buffer overflow when
+          parsing the remote name in src/eir.c.
+        - CVE-2026-80186
+      * SECURITY UPDATE: out-of-bounds access
+        - debian/patches/CVE-2026-85218.patch: avrcp: Fix out-of-bounds parsing of
+          ListPlayerAttributes response in profiles/audio/avrcp.c.
+        - CVE-2026-85218
+  
+     -- Allen Huang <allen.huang@canonical.com>  Wed, 07 Oct 2026 21:29:45 +0100
+  
+    bluez (5.72-0ubuntu5.6) noble; urgency=medium
+  
+      [ Balachandra Bhat ]
+      * d/patches: Fix sending extra bytes with MGMT_OP_ADD_EXT_ADV_DATA
+        (LP: #2164626)
+  
+     -- Daniel van Vugt <daniel.van.vugt@canonical.com>  Tue, 22 Sep 2026 15:09:58 +0800
+  
+    bluez (5.72-0ubuntu5.5) noble; urgency=medium
+  
+      [ Dirk Su ]
+      * Improve audio profiles compatibility (LP: #2122382)
+        d/patches: audio-upgrade-versions-to-latest-possible-to-qualify.patch
+        d/patches: cleanup-endpoints-when-devices-been-removed.patch
+        d/patches: profiles-avdtp-Fix-reply-for-bad-media-transport-for.patch
+  
+     -- Daniel van Vugt <daniel.van.vugt@canonical.com>  Wed, 08 Oct 2025 13:53:01 +0800
+  
+    bluez (5.72-0ubuntu5.4) noble; urgency=medium
+  
+      [ Andreas Glinserer ]
+      * d/patches: device-Fix-Pair-Method-not-setting-auto_connect.patch to fix
+        devices not setting autoconnect correctly. (LP: #2119741)
+  
+     -- Daniel van Vugt <daniel.van.vugt@canonical.com>  Mon, 11 Aug 2025 14:19:18 +0800
+  
+    bluez (5.72-0ubuntu5.3) noble; urgency=medium
+  
+      * d/patches: add reconnect-hsp-on-a2dp-reconnect.patch to fix HSP/HFP
+        connection after resuming from suspend on systems with NVIDIA proprietary
+        driver. (LP: #2092158)
+  
+     -- Yao Wei (é­�éŠ˜å»·) <yao.wei@canonical.com>  Thu, 10 Apr 2025 09:55:42 +0800
+  
+    bluez (5.72-0ubuntu5.1) noble; urgency=medium
+  
+      * Add git-reconnect-fix.patch to resolve reconnection problems for
+        devices after a suspend or restart (LP: #2085162)
+  
+     -- Daniel van Vugt <daniel.van.vugt@canonical.com>  Tue, 25 Feb 2025 14:11:15 +0800
+  
 2024-06-13 bluez 5.72-1
 
   [ Philip Meulengracht <the_meulengracht@hotmail.com> ]
