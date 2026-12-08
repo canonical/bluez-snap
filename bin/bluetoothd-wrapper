@@ -19,4 +19,23 @@ if [ -f "$SNAP_DATA"/.debug_enabled ]; then
     DEBUG="-d"
 fi
 
-exec "$SNAP"/usr/lib/bluetooth/bluetoothd -E $DEBUG
+# Optional override of ReverseServiceDiscovery (see the configure hook). It is
+# applied on top of a user provided $SNAP_DATA/etc/main.conf, if any, via a
+# generated config file; later keys override earlier ones.
+CONFIG=
+RSD_FILE="$SNAP_DATA"/.reverse_service_discovery
+if [ -f "$RSD_FILE" ]; then
+    CONFIG_FILE="$SNAP_DATA"/.main.conf.generated
+    {
+        if [ -f "$SNAP_DATA"/etc/main.conf ]; then
+            cat "$SNAP_DATA"/etc/main.conf
+            echo
+        fi
+        echo "[General]"
+        echo "ReverseServiceDiscovery=$(cat "$RSD_FILE")"
+    } > "$CONFIG_FILE"
+    CONFIG="-f $CONFIG_FILE"
+fi
+
+# shellcheck disable=SC2086
+exec "$SNAP"/usr/lib/bluetooth/bluetoothd -E $DEBUG $CONFIG
