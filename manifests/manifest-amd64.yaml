@@ -1,9 +1,9 @@
 snapcraft-version: 8.14.5
-snapcraft-started-at: '2026-08-25T09:58:46.655310Z'
+snapcraft-started-at: '2026-12-08T12:11:12.083181Z'
 snapcraft-os-release-id: ubuntu
 snapcraft-os-release-version-id: '20.04'
 name: bluez
-version: 5.53-14
+version: 5.53-15
 type: app
 summary: Bluetooth tools and daemons
 description: |
@@ -144,7 +144,7 @@ parts:
     - adduser=3.118ubuntu2
     - advancecomp=2.1-2.1ubuntu0.20.04.1
     - apparmor=2.13.3-7ubuntu5.4+esm1
-    - apt=2.0.11
+    - apt=2.0.12+esm1
     - autoconf=2.69-11.1
     - automake=1:1.16.1-4ubuntu6
     - autopoint=0.19.8.1-10build1
@@ -158,18 +158,18 @@ parts:
     - bison=2:3.5.1+dfsg-1
     - bsdutils=1:2.34-0.1ubuntu9.6+esm1
     - build-essential=12.8ubuntu1.1
-    - bzip2=1.0.8-2
-    - ca-certificates=20240203~20.04.1
+    - bzip2=1.0.8-2ubuntu0.1~esm1
+    - ca-certificates=20240203~20.04.2ubuntu0.1~esm4
     - check=0.10.0-3build2
     - coreutils=8.30-3ubuntu2
     - cpp-9=9.4.0-1ubuntu1~20.04.3
     - cpp=4:9.3.0-1ubuntu2
     - dash=0.5.10.2-6
-    - dbus-user-session=1.12.16-2ubuntu2.3
-    - dbus=1.12.16-2ubuntu2.3
+    - dbus-user-session=1.12.16-2ubuntu2.3+esm1
+    - dbus=1.12.16-2ubuntu2.3+esm1
     - debconf=1.5.73
     - debianutils=4.9.1
-    - diffutils=1:3.7-3
+    - diffutils=1:3.7-3ubuntu0.1~esm1
     - dpkg-dev=1.19.7ubuntu3.2
     - dpkg=1.19.7ubuntu3.2
     - e2fsprogs=1.45.5-2ubuntu1.2
@@ -187,39 +187,39 @@ parts:
     - gcc=4:9.3.0-1ubuntu2
     - gir1.2-glib-2.0=1.64.1-1~ubuntu20.04.1
     - gir1.2-ical-3.0=3.0.8-1
-    - git-man=1:2.25.1-1ubuntu3.14+esm5
-    - git=1:2.25.1-1ubuntu3.14+esm5
+    - git-man=1:2.25.1-1ubuntu3.14+esm6
+    - git=1:2.25.1-1ubuntu3.14+esm6
     - gpg-agent=2.2.19-3ubuntu2.5+esm1
     - gpg=2.2.19-3ubuntu2.5+esm1
     - gpgconf=2.2.19-3ubuntu2.5+esm1
     - gpgv=2.2.19-3ubuntu2.5+esm1
     - grep=3.4-1
-    - gzip=1.10-0ubuntu4.1
+    - gzip=1.10-0ubuntu4.1+esm1
     - hostname=3.23
-    - icu-devtools=66.1-2ubuntu2.1
+    - icu-devtools=66.1-2ubuntu2.1+esm1
     - init-system-helpers=1.57
     - init=1.57
     - libacl1=2.2.53-6
     - libapparmor1=2.13.3-7ubuntu5.4+esm1
-    - libapt-pkg6.0=2.0.11
+    - libapt-pkg6.0=2.0.12+esm1
     - libargon2-1=0~20171227-0.2
     - libasan5=9.4.0-1ubuntu1~20.04.3
     - libasn1-8-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libassuan0=2.5.3-7ubuntu2
     - libatomic1=10.5.0-1ubuntu1~20.04.1+esm1
-    - libattr1=1:2.4.48-5
+    - libattr1=1:2.4.48-5ubuntu0.1~esm1
     - libaudit-common=1:2.8.5-2ubuntu6
     - libaudit1=1:2.8.5-2ubuntu6
     - libbinutils=2.34-6ubuntu1.11+esm2
     - libblkid-dev=2.34-0.1ubuntu9.6+esm1
     - libblkid1=2.34-0.1ubuntu9.6+esm1
-    - libbrotli1=1.0.7-6ubuntu0.1
+    - libbrotli1=1.0.7-6ubuntu0.1+esm1
     - libbsd0=0.10.0-1
-    - libbz2-1.0=1.0.8-2
-    - libc-bin=2.31-0ubuntu9.18+esm1
-    - libc-dev-bin=2.31-0ubuntu9.18+esm1
-    - libc6-dev=2.31-0ubuntu9.18+esm1
-    - libc6=2.31-0ubuntu9.18+esm1
+    - libbz2-1.0=1.0.8-2ubuntu0.1~esm1
+    - libc-bin=2.31-0ubuntu9.18+esm2
+    - libc-dev-bin=2.31-0ubuntu9.18+esm2
+    - libc6-dev=2.31-0ubuntu9.18+esm2
+    - libc6=2.31-0ubuntu9.18+esm2
     - libcap-ng-dev=0.7.9-2.1build1
     - libcap-ng0=0.7.9-2.1build1
     - libcap2=1:2.32-1ubuntu0.2+esm1
@@ -231,12 +231,12 @@ parts:
     - libcryptsetup12=2:2.2.2-3ubuntu2.5
     - libctf-nobfd0=2.34-6ubuntu1.11+esm2
     - libctf0=2.34-6ubuntu1.11+esm2
-    - libcurl3-gnutls=7.68.0-1ubuntu2.25+esm6
+    - libcurl3-gnutls=7.68.0-1ubuntu2.25+esm10
     - libdb-dev=1:5.3.21~exp1ubuntu2
     - libdb5.3-dev=5.3.28+dfsg1-0.6ubuntu2
     - libdb5.3=5.3.28+dfsg1-0.6ubuntu2
-    - libdbus-1-3=1.12.16-2ubuntu2.3
-    - libdbus-1-dev=1.12.16-2ubuntu2.3
+    - libdbus-1-3=1.12.16-2ubuntu2.3+esm1
+    - libdbus-1-dev=1.12.16-2ubuntu2.3+esm1
     - libdbus-glib-1-2=0.110-5fakssync1
     - libdbus-glib-1-dev-bin=0.110-5fakssync1
     - libdbus-glib-1-dev=0.110-5fakssync1
@@ -246,7 +246,7 @@ parts:
     - libedit2=3.1-20191231-1
     - libelf1=0.176-1.1ubuntu0.1
     - liberror-perl=0.17029-1
-    - libexpat1=2.2.9-1ubuntu0.8+esm1
+    - libexpat1=2.2.9-1ubuntu0.8+esm4
     - libext2fs2=1.45.5-2ubuntu1.2
     - libfakeroot=1.24-1
     - libfdisk1=2.34-0.1ubuntu9.6+esm1
@@ -260,16 +260,16 @@ parts:
     - libgdbm-compat4=1.18.1-5
     - libgdbm6=1.18.1-5
     - libgirepository-1.0-1=1.64.1-1~ubuntu20.04.1
-    - libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm1
+    - libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm2
     - libgmp10=2:6.2.0+dfsg-4ubuntu0.1
     - libgnutls30=3.6.13-2ubuntu1.12+esm3
     - libgomp1=10.5.0-1ubuntu1~20.04.1+esm1
     - libgpg-error0=1.37-1
-    - libgssapi-krb5-2=1.17-6ubuntu4.11
+    - libgssapi-krb5-2=1.17-6ubuntu4.11+esm1
     - libgssapi3-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libhcrypto4-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libheimbase1-heimdal=7.7.0+dfsg-1ubuntu1.4
@@ -278,27 +278,27 @@ parts:
     - libhx509-5-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libical-dev=3.0.8-1
     - libical3=3.0.8-1
-    - libicu-dev=66.1-2ubuntu2.1
-    - libicu66=66.1-2ubuntu2.1
+    - libicu-dev=66.1-2ubuntu2.1+esm1
+    - libicu66=66.1-2ubuntu2.1+esm1
     - libidn2-0=2.2.0-2
     - libip4tc2=1.8.4-3ubuntu2.1
     - libisl22=0.22.1-1
     - libitm1=10.5.0-1ubuntu1~20.04.1+esm1
     - libjson-c-dev=0.13.1+dfsg-7ubuntu0.3
     - libjson-c4=0.13.1+dfsg-7ubuntu0.3
-    - libk5crypto3=1.17-6ubuntu4.11
+    - libk5crypto3=1.17-6ubuntu4.11+esm1
     - libkeyutils1=1.6-6ubuntu1.1
     - libkmod2=27-1ubuntu2.1+esm1
     - libkrb5-26-heimdal=7.7.0+dfsg-1ubuntu1.4
-    - libkrb5-3=1.17-6ubuntu4.11
-    - libkrb5support0=1.17-6ubuntu4.11
+    - libkrb5-3=1.17-6ubuntu4.11+esm1
+    - libkrb5support0=1.17-6ubuntu4.11+esm1
     - libldap-2.4-2=2.4.49+dfsg-2ubuntu1.10
     - libldap-common=2.4.49+dfsg-2ubuntu1.10
     - liblockfile-bin=1.16-1.1
     - liblockfile1=1.16-1.1
     - liblsan0=10.5.0-1ubuntu1~20.04.1+esm1
     - liblz4-1=1.9.2-2ubuntu0.20.04.1
-    - liblzma5=5.2.4-1ubuntu1.1+esm1
+    - liblzma5=5.2.4-1ubuntu1.1+esm2
     - liblzo2-2=2.10-2
     - libmagic-mgc=1:5.38-4
     - libmagic1=1:5.38-4
@@ -307,42 +307,42 @@ parts:
     - libmpc3=1.1.0-1
     - libmpdec2=2.4.2-3
     - libmpfr6=4.0.2-1
-    - libncurses-dev=6.2-0ubuntu2.1+esm1
-    - libncurses6=6.2-0ubuntu2.1+esm1
-    - libncursesw6=6.2-0ubuntu2.1+esm1
+    - libncurses-dev=6.2-0ubuntu2.1+esm2
+    - libncurses6=6.2-0ubuntu2.1+esm2
+    - libncursesw6=6.2-0ubuntu2.1+esm2
     - libnettle7=3.5.1+really3.5.1-2ubuntu0.2
     - libnghttp2-14=1.40.0-1ubuntu0.3+esm1
     - libnpth0=1.6-1
-    - libp11-kit0=0.23.20-1ubuntu0.1
-    - libpam-modules-bin=1.3.1-5ubuntu4.7
-    - libpam-modules=1.3.1-5ubuntu4.7
-    - libpam-runtime=1.3.1-5ubuntu4.7
-    - libpam-systemd=245.4-4ubuntu3.24+esm3
-    - libpam0g=1.3.1-5ubuntu4.7
+    - libp11-kit0=0.23.20-1ubuntu0.1+esm1
+    - libpam-modules-bin=1.3.1-5ubuntu4.7+esm2
+    - libpam-modules=1.3.1-5ubuntu4.7+esm2
+    - libpam-runtime=1.3.1-5ubuntu4.7+esm2
+    - libpam-systemd=245.4-4ubuntu3.24+esm8
+    - libpam0g=1.3.1-5ubuntu4.7+esm2
     - libpcre16-3=2:8.39-12ubuntu0.1
-    - libpcre2-16-0=10.34-7ubuntu0.1
-    - libpcre2-32-0=10.34-7ubuntu0.1
-    - libpcre2-8-0=10.34-7ubuntu0.1
-    - libpcre2-dev=10.34-7ubuntu0.1
-    - libpcre2-posix2=10.34-7ubuntu0.1
+    - libpcre2-16-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-32-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-8-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-dev=10.34-7ubuntu0.1+esm1
+    - libpcre2-posix2=10.34-7ubuntu0.1+esm1
     - libpcre3-dev=2:8.39-12ubuntu0.1
     - libpcre32-3=2:8.39-12ubuntu0.1
     - libpcre3=2:8.39-12ubuntu0.1
     - libpcrecpp0v5=2:8.39-12ubuntu0.1
-    - libperl5.30=5.30.0-9ubuntu0.5+esm2
-    - libpng16-16=1.6.37-2ubuntu0.1~esm3
+    - libperl5.30=5.30.0-9ubuntu0.5+esm6
+    - libpng16-16=1.6.37-2ubuntu0.1~esm4
     - libprocps8=2:3.3.16-1ubuntu2.4
     - libpsl5=0.21.0-1ubuntu1
     - libpython3-stdlib=3.8.2-0ubuntu2
-    - libpython3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm6
-    - libpython3.8-stdlib=3.8.10-0ubuntu1~20.04.18+esm6
+    - libpython3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm7
+    - libpython3.8-stdlib=3.8.10-0ubuntu1~20.04.18+esm7
     - libquadmath0=10.5.0-1ubuntu1~20.04.1+esm1
     - libreadline-dev=8.0-4
     - libreadline8=8.0-4
     - libroken18-heimdal=7.7.0+dfsg-1ubuntu1.4
     - librtmp1=2.4+20151223.gitfa8646d.1-2build1
-    - libsasl2-2=2.1.27+dfsg-2ubuntu0.1
-    - libsasl2-modules-db=2.1.27+dfsg-2ubuntu0.1
+    - libsasl2-2=2.1.27+dfsg-2ubuntu0.1+esm2
+    - libsasl2-modules-db=2.1.27+dfsg-2ubuntu0.1+esm2
     - libseccomp2=2.5.1-1ubuntu1~20.04.2
     - libselinux1-dev=3.0-1build2
     - libselinux1=3.0-1build2
@@ -352,31 +352,31 @@ parts:
     - libsepol1=3.0-1ubuntu0.1
     - libsigsegv2=2.12-2
     - libsmartcols1=2.34-0.1ubuntu9.6+esm1
-    - libsqlite3-0=3.31.1-4ubuntu0.7+esm1
+    - libsqlite3-0=3.31.1-4ubuntu0.7+esm2
     - libsquashfuse0=0.1.103-2
     - libss2=1.45.5-2ubuntu1.2
-    - libssh-4=0.9.3-2ubuntu2.5+esm4
-    - libssl1.1=1.1.1f-1ubuntu2.24+esm4
+    - libssh-4=0.9.3-2ubuntu2.5+esm5
+    - libssl1.1=1.1.1f-1ubuntu2.24+esm6
     - libstdc++-9-dev=9.4.0-1ubuntu1~20.04.3
     - libstdc++6=10.5.0-1ubuntu1~20.04.1+esm1
     - libsubunit-dev=1.4.0-0ubuntu1
     - libsubunit0=1.4.0-0ubuntu1
-    - libsystemd0=245.4-4ubuntu3.24+esm3
+    - libsystemd0=245.4-4ubuntu3.24+esm8
     - libtasn1-6=4.16.0-2ubuntu0.1+esm1
-    - libtinfo6=6.2-0ubuntu2.1+esm1
+    - libtinfo6=6.2-0ubuntu2.1+esm2
     - libtool=2.4.6-14
     - libtsan0=10.5.0-1ubuntu1~20.04.1+esm1
     - libubsan1=10.5.0-1ubuntu1~20.04.1+esm1
-    - libudev-dev=245.4-4ubuntu3.24+esm3
-    - libudev1=245.4-4ubuntu3.24+esm3
+    - libudev-dev=245.4-4ubuntu3.24+esm8
+    - libudev1=245.4-4ubuntu3.24+esm8
     - libunistring2=0.9.10-2
     - libuuid1=2.34-0.1ubuntu9.6+esm1
     - libwind0-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libwrap0=7.6.q-30
     - libzstd1=1.4.4+dfsg-3ubuntu0.1
-    - linux-libc-dev=5.4.0-234.254
+    - linux-libc-dev=5.4.0-247.267
     - lockfile-progs=0.1.18
-    - login=1:4.8.1-1ubuntu5.20.04.5
+    - login=1:4.8.1-1ubuntu5.20.04.5+esm1
     - logsave=1.45.5-2ubuntu1.2
     - lsb-base=11.1.0ubuntu2
     - m4=1.4.18-4
@@ -384,16 +384,16 @@ parts:
     - mawk=1.3.4.20200120-2
     - mime-support=3.64ubuntu1
     - mount=2.34-0.1ubuntu9.6+esm1
-    - ncurses-base=6.2-0ubuntu2.1+esm1
-    - ncurses-bin=6.2-0ubuntu2.1+esm1
-    - openssh-client=1:8.2p1-4ubuntu0.13+esm1
-    - openssl=1.1.1f-1ubuntu2.24+esm4
+    - ncurses-base=6.2-0ubuntu2.1+esm2
+    - ncurses-bin=6.2-0ubuntu2.1+esm2
+    - openssh-client=1:8.2p1-4ubuntu0.13+esm4
+    - openssl=1.1.1f-1ubuntu2.24+esm6
     - optipng=0.7.7-1
-    - passwd=1:4.8.1-1ubuntu5.20.04.5
+    - passwd=1:4.8.1-1ubuntu5.20.04.5+esm1
     - patch=2.7.6-6
-    - perl-base=5.30.0-9ubuntu0.5+esm2
-    - perl-modules-5.30=5.30.0-9ubuntu0.5+esm2
-    - perl=5.30.0-9ubuntu0.5+esm2
+    - perl-base=5.30.0-9ubuntu0.5+esm6
+    - perl-modules-5.30=5.30.0-9ubuntu0.5+esm6
+    - perl=5.30.0-9ubuntu0.5+esm6
     - pinentry-curses=1.1.0-3build1
     - pkg-config=0.29.1-0ubuntu4
     - pkgbinarymangler=144.20.04.0
@@ -402,8 +402,8 @@ parts:
     - python3-distutils=3.8.10-0ubuntu1~20.04
     - python3-lib2to3=3.8.10-0ubuntu1~20.04
     - python3-minimal=3.8.2-0ubuntu2
-    - python3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm6
-    - python3.8=3.8.10-0ubuntu1~20.04.18+esm6
+    - python3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm7
+    - python3.8=3.8.10-0ubuntu1~20.04.18+esm7
     - python3=3.8.2-0ubuntu2
     - readline-common=8.0-4
     - sed=4.7-1ubuntu0.1~esm1
@@ -412,25 +412,25 @@ parts:
     - socat=1.7.3.3-2
     - squashfs-tools=1:4.4-1ubuntu0.3
     - squashfuse=0.1.103-2
-    - sudo=1.8.31-1ubuntu1.5+esm1
-    - systemd-sysv=245.4-4ubuntu3.24+esm3
-    - systemd-timesyncd=245.4-4ubuntu3.24+esm3
-    - systemd=245.4-4ubuntu3.24+esm3
+    - sudo=1.8.31-1ubuntu1.5+esm2
+    - systemd-sysv=245.4-4ubuntu3.24+esm8
+    - systemd-timesyncd=245.4-4ubuntu3.24+esm8
+    - systemd=245.4-4ubuntu3.24+esm8
     - sysvinit-utils=2.96-2.1ubuntu1
     - tar=1.30+dfsg-7ubuntu0.20.04.4+esm3
-    - tzdata=2026c-0ubuntu0.20.04+esm1
+    - tzdata=2026e-0ubuntu0.20.04+esm1
     - ubuntu-keyring=2020.02.11.4
-    - udev=245.4-4ubuntu3.24+esm3
+    - udev=245.4-4ubuntu3.24+esm8
     - util-linux=2.34-0.1ubuntu9.6+esm1
     - uuid-dev=2.34-0.1ubuntu9.6+esm1
-    - xz-utils=5.2.4-1ubuntu1.1+esm1
+    - xz-utils=5.2.4-1ubuntu1.1+esm2
     - zlib1g-dev=1:1.2.11.dfsg-2ubuntu1.5
     - zlib1g=1:1.2.11.dfsg-2ubuntu1.5
     installed-snaps:
-    - core20=2866
-    - core24=1643
+    - core20=3015
+    - core24=2322
     - snapcraft=17614
-    - snapd=27710
+    - snapd=28332
     override-build: |
       set -ex
       "/build/bluez-snap-20/stage"/build-tools/check-versions bluez yes
@@ -468,7 +468,7 @@ parts:
     source-type: git
     stage: []
     stage-packages: []
-    uname: 'Linux 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:41:49
+    uname: 'Linux 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16
       UTC 2026 x86_64 x86_64 x86_64 GNU/Linux'
   bluez-common:
     build-packages: []
@@ -476,7 +476,7 @@ parts:
     - adduser=3.118ubuntu2
     - advancecomp=2.1-2.1ubuntu0.20.04.1
     - apparmor=2.13.3-7ubuntu5.4+esm1
-    - apt=2.0.11
+    - apt=2.0.12+esm1
     - autoconf=2.69-11.1
     - automake=1:1.16.1-4ubuntu6
     - autopoint=0.19.8.1-10build1
@@ -490,18 +490,18 @@ parts:
     - bison=2:3.5.1+dfsg-1
     - bsdutils=1:2.34-0.1ubuntu9.6+esm1
     - build-essential=12.8ubuntu1.1
-    - bzip2=1.0.8-2
-    - ca-certificates=20240203~20.04.1
+    - bzip2=1.0.8-2ubuntu0.1~esm1
+    - ca-certificates=20240203~20.04.2ubuntu0.1~esm4
     - check=0.10.0-3build2
     - coreutils=8.30-3ubuntu2
     - cpp-9=9.4.0-1ubuntu1~20.04.3
     - cpp=4:9.3.0-1ubuntu2
     - dash=0.5.10.2-6
-    - dbus-user-session=1.12.16-2ubuntu2.3
-    - dbus=1.12.16-2ubuntu2.3
+    - dbus-user-session=1.12.16-2ubuntu2.3+esm1
+    - dbus=1.12.16-2ubuntu2.3+esm1
     - debconf=1.5.73
     - debianutils=4.9.1
-    - diffutils=1:3.7-3
+    - diffutils=1:3.7-3ubuntu0.1~esm1
     - dpkg-dev=1.19.7ubuntu3.2
     - dpkg=1.19.7ubuntu3.2
     - e2fsprogs=1.45.5-2ubuntu1.2
@@ -519,39 +519,39 @@ parts:
     - gcc=4:9.3.0-1ubuntu2
     - gir1.2-glib-2.0=1.64.1-1~ubuntu20.04.1
     - gir1.2-ical-3.0=3.0.8-1
-    - git-man=1:2.25.1-1ubuntu3.14+esm5
-    - git=1:2.25.1-1ubuntu3.14+esm5
+    - git-man=1:2.25.1-1ubuntu3.14+esm6
+    - git=1:2.25.1-1ubuntu3.14+esm6
     - gpg-agent=2.2.19-3ubuntu2.5+esm1
     - gpg=2.2.19-3ubuntu2.5+esm1
     - gpgconf=2.2.19-3ubuntu2.5+esm1
     - gpgv=2.2.19-3ubuntu2.5+esm1
     - grep=3.4-1
-    - gzip=1.10-0ubuntu4.1
+    - gzip=1.10-0ubuntu4.1+esm1
     - hostname=3.23
-    - icu-devtools=66.1-2ubuntu2.1
+    - icu-devtools=66.1-2ubuntu2.1+esm1
     - init-system-helpers=1.57
     - init=1.57
     - libacl1=2.2.53-6
     - libapparmor1=2.13.3-7ubuntu5.4+esm1
-    - libapt-pkg6.0=2.0.11
+    - libapt-pkg6.0=2.0.12+esm1
     - libargon2-1=0~20171227-0.2
     - libasan5=9.4.0-1ubuntu1~20.04.3
     - libasn1-8-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libassuan0=2.5.3-7ubuntu2
     - libatomic1=10.5.0-1ubuntu1~20.04.1+esm1
-    - libattr1=1:2.4.48-5
+    - libattr1=1:2.4.48-5ubuntu0.1~esm1
     - libaudit-common=1:2.8.5-2ubuntu6
     - libaudit1=1:2.8.5-2ubuntu6
     - libbinutils=2.34-6ubuntu1.11+esm2
     - libblkid-dev=2.34-0.1ubuntu9.6+esm1
     - libblkid1=2.34-0.1ubuntu9.6+esm1
-    - libbrotli1=1.0.7-6ubuntu0.1
+    - libbrotli1=1.0.7-6ubuntu0.1+esm1
     - libbsd0=0.10.0-1
-    - libbz2-1.0=1.0.8-2
-    - libc-bin=2.31-0ubuntu9.18+esm1
-    - libc-dev-bin=2.31-0ubuntu9.18+esm1
-    - libc6-dev=2.31-0ubuntu9.18+esm1
-    - libc6=2.31-0ubuntu9.18+esm1
+    - libbz2-1.0=1.0.8-2ubuntu0.1~esm1
+    - libc-bin=2.31-0ubuntu9.18+esm2
+    - libc-dev-bin=2.31-0ubuntu9.18+esm2
+    - libc6-dev=2.31-0ubuntu9.18+esm2
+    - libc6=2.31-0ubuntu9.18+esm2
     - libcap-ng-dev=0.7.9-2.1build1
     - libcap-ng0=0.7.9-2.1build1
     - libcap2=1:2.32-1ubuntu0.2+esm1
@@ -563,12 +563,12 @@ parts:
     - libcryptsetup12=2:2.2.2-3ubuntu2.5
     - libctf-nobfd0=2.34-6ubuntu1.11+esm2
     - libctf0=2.34-6ubuntu1.11+esm2
-    - libcurl3-gnutls=7.68.0-1ubuntu2.25+esm6
+    - libcurl3-gnutls=7.68.0-1ubuntu2.25+esm10
     - libdb-dev=1:5.3.21~exp1ubuntu2
     - libdb5.3-dev=5.3.28+dfsg1-0.6ubuntu2
     - libdb5.3=5.3.28+dfsg1-0.6ubuntu2
-    - libdbus-1-3=1.12.16-2ubuntu2.3
-    - libdbus-1-dev=1.12.16-2ubuntu2.3
+    - libdbus-1-3=1.12.16-2ubuntu2.3+esm1
+    - libdbus-1-dev=1.12.16-2ubuntu2.3+esm1
     - libdbus-glib-1-2=0.110-5fakssync1
     - libdbus-glib-1-dev-bin=0.110-5fakssync1
     - libdbus-glib-1-dev=0.110-5fakssync1
@@ -578,7 +578,7 @@ parts:
     - libedit2=3.1-20191231-1
     - libelf1=0.176-1.1ubuntu0.1
     - liberror-perl=0.17029-1
-    - libexpat1=2.2.9-1ubuntu0.8+esm1
+    - libexpat1=2.2.9-1ubuntu0.8+esm4
     - libext2fs2=1.45.5-2ubuntu1.2
     - libfakeroot=1.24-1
     - libfdisk1=2.34-0.1ubuntu9.6+esm1
@@ -592,16 +592,16 @@ parts:
     - libgdbm-compat4=1.18.1-5
     - libgdbm6=1.18.1-5
     - libgirepository-1.0-1=1.64.1-1~ubuntu20.04.1
-    - libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm1
+    - libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm2
     - libgmp10=2:6.2.0+dfsg-4ubuntu0.1
     - libgnutls30=3.6.13-2ubuntu1.12+esm3
     - libgomp1=10.5.0-1ubuntu1~20.04.1+esm1
     - libgpg-error0=1.37-1
-    - libgssapi-krb5-2=1.17-6ubuntu4.11
+    - libgssapi-krb5-2=1.17-6ubuntu4.11+esm1
     - libgssapi3-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libhcrypto4-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libheimbase1-heimdal=7.7.0+dfsg-1ubuntu1.4
@@ -610,27 +610,27 @@ parts:
     - libhx509-5-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libical-dev=3.0.8-1
     - libical3=3.0.8-1
-    - libicu-dev=66.1-2ubuntu2.1
-    - libicu66=66.1-2ubuntu2.1
+    - libicu-dev=66.1-2ubuntu2.1+esm1
+    - libicu66=66.1-2ubuntu2.1+esm1
     - libidn2-0=2.2.0-2
     - libip4tc2=1.8.4-3ubuntu2.1
     - libisl22=0.22.1-1
     - libitm1=10.5.0-1ubuntu1~20.04.1+esm1
     - libjson-c-dev=0.13.1+dfsg-7ubuntu0.3
     - libjson-c4=0.13.1+dfsg-7ubuntu0.3
-    - libk5crypto3=1.17-6ubuntu4.11
+    - libk5crypto3=1.17-6ubuntu4.11+esm1
     - libkeyutils1=1.6-6ubuntu1.1
     - libkmod2=27-1ubuntu2.1+esm1
     - libkrb5-26-heimdal=7.7.0+dfsg-1ubuntu1.4
-    - libkrb5-3=1.17-6ubuntu4.11
-    - libkrb5support0=1.17-6ubuntu4.11
+    - libkrb5-3=1.17-6ubuntu4.11+esm1
+    - libkrb5support0=1.17-6ubuntu4.11+esm1
     - libldap-2.4-2=2.4.49+dfsg-2ubuntu1.10
     - libldap-common=2.4.49+dfsg-2ubuntu1.10
     - liblockfile-bin=1.16-1.1
     - liblockfile1=1.16-1.1
     - liblsan0=10.5.0-1ubuntu1~20.04.1+esm1
     - liblz4-1=1.9.2-2ubuntu0.20.04.1
-    - liblzma5=5.2.4-1ubuntu1.1+esm1
+    - liblzma5=5.2.4-1ubuntu1.1+esm2
     - liblzo2-2=2.10-2
     - libmagic-mgc=1:5.38-4
     - libmagic1=1:5.38-4
@@ -639,42 +639,42 @@ parts:
     - libmpc3=1.1.0-1
     - libmpdec2=2.4.2-3
     - libmpfr6=4.0.2-1
-    - libncurses-dev=6.2-0ubuntu2.1+esm1
-    - libncurses6=6.2-0ubuntu2.1+esm1
-    - libncursesw6=6.2-0ubuntu2.1+esm1
+    - libncurses-dev=6.2-0ubuntu2.1+esm2
+    - libncurses6=6.2-0ubuntu2.1+esm2
+    - libncursesw6=6.2-0ubuntu2.1+esm2
     - libnettle7=3.5.1+really3.5.1-2ubuntu0.2
     - libnghttp2-14=1.40.0-1ubuntu0.3+esm1
     - libnpth0=1.6-1
-    - libp11-kit0=0.23.20-1ubuntu0.1
-    - libpam-modules-bin=1.3.1-5ubuntu4.7
-    - libpam-modules=1.3.1-5ubuntu4.7
-    - libpam-runtime=1.3.1-5ubuntu4.7
-    - libpam-systemd=245.4-4ubuntu3.24+esm3
-    - libpam0g=1.3.1-5ubuntu4.7
+    - libp11-kit0=0.23.20-1ubuntu0.1+esm1
+    - libpam-modules-bin=1.3.1-5ubuntu4.7+esm2
+    - libpam-modules=1.3.1-5ubuntu4.7+esm2
+    - libpam-runtime=1.3.1-5ubuntu4.7+esm2
+    - libpam-systemd=245.4-4ubuntu3.24+esm8
+    - libpam0g=1.3.1-5ubuntu4.7+esm2
     - libpcre16-3=2:8.39-12ubuntu0.1
-    - libpcre2-16-0=10.34-7ubuntu0.1
-    - libpcre2-32-0=10.34-7ubuntu0.1
-    - libpcre2-8-0=10.34-7ubuntu0.1
-    - libpcre2-dev=10.34-7ubuntu0.1
-    - libpcre2-posix2=10.34-7ubuntu0.1
+    - libpcre2-16-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-32-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-8-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-dev=10.34-7ubuntu0.1+esm1
+    - libpcre2-posix2=10.34-7ubuntu0.1+esm1
     - libpcre3-dev=2:8.39-12ubuntu0.1
     - libpcre32-3=2:8.39-12ubuntu0.1
     - libpcre3=2:8.39-12ubuntu0.1
     - libpcrecpp0v5=2:8.39-12ubuntu0.1
-    - libperl5.30=5.30.0-9ubuntu0.5+esm2
-    - libpng16-16=1.6.37-2ubuntu0.1~esm3
+    - libperl5.30=5.30.0-9ubuntu0.5+esm6
+    - libpng16-16=1.6.37-2ubuntu0.1~esm4
     - libprocps8=2:3.3.16-1ubuntu2.4
     - libpsl5=0.21.0-1ubuntu1
     - libpython3-stdlib=3.8.2-0ubuntu2
-    - libpython3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm6
-    - libpython3.8-stdlib=3.8.10-0ubuntu1~20.04.18+esm6
+    - libpython3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm7
+    - libpython3.8-stdlib=3.8.10-0ubuntu1~20.04.18+esm7
     - libquadmath0=10.5.0-1ubuntu1~20.04.1+esm1
     - libreadline-dev=8.0-4
     - libreadline8=8.0-4
     - libroken18-heimdal=7.7.0+dfsg-1ubuntu1.4
     - librtmp1=2.4+20151223.gitfa8646d.1-2build1
-    - libsasl2-2=2.1.27+dfsg-2ubuntu0.1
-    - libsasl2-modules-db=2.1.27+dfsg-2ubuntu0.1
+    - libsasl2-2=2.1.27+dfsg-2ubuntu0.1+esm2
+    - libsasl2-modules-db=2.1.27+dfsg-2ubuntu0.1+esm2
     - libseccomp2=2.5.1-1ubuntu1~20.04.2
     - libselinux1-dev=3.0-1build2
     - libselinux1=3.0-1build2
@@ -684,31 +684,31 @@ parts:
     - libsepol1=3.0-1ubuntu0.1
     - libsigsegv2=2.12-2
     - libsmartcols1=2.34-0.1ubuntu9.6+esm1
-    - libsqlite3-0=3.31.1-4ubuntu0.7+esm1
+    - libsqlite3-0=3.31.1-4ubuntu0.7+esm2
     - libsquashfuse0=0.1.103-2
     - libss2=1.45.5-2ubuntu1.2
-    - libssh-4=0.9.3-2ubuntu2.5+esm4
-    - libssl1.1=1.1.1f-1ubuntu2.24+esm4
+    - libssh-4=0.9.3-2ubuntu2.5+esm5
+    - libssl1.1=1.1.1f-1ubuntu2.24+esm6
     - libstdc++-9-dev=9.4.0-1ubuntu1~20.04.3
     - libstdc++6=10.5.0-1ubuntu1~20.04.1+esm1
     - libsubunit-dev=1.4.0-0ubuntu1
     - libsubunit0=1.4.0-0ubuntu1
-    - libsystemd0=245.4-4ubuntu3.24+esm3
+    - libsystemd0=245.4-4ubuntu3.24+esm8
     - libtasn1-6=4.16.0-2ubuntu0.1+esm1
-    - libtinfo6=6.2-0ubuntu2.1+esm1
+    - libtinfo6=6.2-0ubuntu2.1+esm2
     - libtool=2.4.6-14
     - libtsan0=10.5.0-1ubuntu1~20.04.1+esm1
     - libubsan1=10.5.0-1ubuntu1~20.04.1+esm1
-    - libudev-dev=245.4-4ubuntu3.24+esm3
-    - libudev1=245.4-4ubuntu3.24+esm3
+    - libudev-dev=245.4-4ubuntu3.24+esm8
+    - libudev1=245.4-4ubuntu3.24+esm8
     - libunistring2=0.9.10-2
     - libuuid1=2.34-0.1ubuntu9.6+esm1
     - libwind0-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libwrap0=7.6.q-30
     - libzstd1=1.4.4+dfsg-3ubuntu0.1
-    - linux-libc-dev=5.4.0-234.254
+    - linux-libc-dev=5.4.0-247.267
     - lockfile-progs=0.1.18
-    - login=1:4.8.1-1ubuntu5.20.04.5
+    - login=1:4.8.1-1ubuntu5.20.04.5+esm1
     - logsave=1.45.5-2ubuntu1.2
     - lsb-base=11.1.0ubuntu2
     - m4=1.4.18-4
@@ -716,16 +716,16 @@ parts:
     - mawk=1.3.4.20200120-2
     - mime-support=3.64ubuntu1
     - mount=2.34-0.1ubuntu9.6+esm1
-    - ncurses-base=6.2-0ubuntu2.1+esm1
-    - ncurses-bin=6.2-0ubuntu2.1+esm1
-    - openssh-client=1:8.2p1-4ubuntu0.13+esm1
-    - openssl=1.1.1f-1ubuntu2.24+esm4
+    - ncurses-base=6.2-0ubuntu2.1+esm2
+    - ncurses-bin=6.2-0ubuntu2.1+esm2
+    - openssh-client=1:8.2p1-4ubuntu0.13+esm4
+    - openssl=1.1.1f-1ubuntu2.24+esm6
     - optipng=0.7.7-1
-    - passwd=1:4.8.1-1ubuntu5.20.04.5
+    - passwd=1:4.8.1-1ubuntu5.20.04.5+esm1
     - patch=2.7.6-6
-    - perl-base=5.30.0-9ubuntu0.5+esm2
-    - perl-modules-5.30=5.30.0-9ubuntu0.5+esm2
-    - perl=5.30.0-9ubuntu0.5+esm2
+    - perl-base=5.30.0-9ubuntu0.5+esm6
+    - perl-modules-5.30=5.30.0-9ubuntu0.5+esm6
+    - perl=5.30.0-9ubuntu0.5+esm6
     - pinentry-curses=1.1.0-3build1
     - pkg-config=0.29.1-0ubuntu4
     - pkgbinarymangler=144.20.04.0
@@ -734,8 +734,8 @@ parts:
     - python3-distutils=3.8.10-0ubuntu1~20.04
     - python3-lib2to3=3.8.10-0ubuntu1~20.04
     - python3-minimal=3.8.2-0ubuntu2
-    - python3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm6
-    - python3.8=3.8.10-0ubuntu1~20.04.18+esm6
+    - python3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm7
+    - python3.8=3.8.10-0ubuntu1~20.04.18+esm7
     - python3=3.8.2-0ubuntu2
     - readline-common=8.0-4
     - sed=4.7-1ubuntu0.1~esm1
@@ -744,25 +744,25 @@ parts:
     - socat=1.7.3.3-2
     - squashfs-tools=1:4.4-1ubuntu0.3
     - squashfuse=0.1.103-2
-    - sudo=1.8.31-1ubuntu1.5+esm1
-    - systemd-sysv=245.4-4ubuntu3.24+esm3
-    - systemd-timesyncd=245.4-4ubuntu3.24+esm3
-    - systemd=245.4-4ubuntu3.24+esm3
+    - sudo=1.8.31-1ubuntu1.5+esm2
+    - systemd-sysv=245.4-4ubuntu3.24+esm8
+    - systemd-timesyncd=245.4-4ubuntu3.24+esm8
+    - systemd=245.4-4ubuntu3.24+esm8
     - sysvinit-utils=2.96-2.1ubuntu1
     - tar=1.30+dfsg-7ubuntu0.20.04.4+esm3
-    - tzdata=2026c-0ubuntu0.20.04+esm1
+    - tzdata=2026e-0ubuntu0.20.04+esm1
     - ubuntu-keyring=2020.02.11.4
-    - udev=245.4-4ubuntu3.24+esm3
+    - udev=245.4-4ubuntu3.24+esm8
     - util-linux=2.34-0.1ubuntu9.6+esm1
     - uuid-dev=2.34-0.1ubuntu9.6+esm1
-    - xz-utils=5.2.4-1ubuntu1.1+esm1
+    - xz-utils=5.2.4-1ubuntu1.1+esm2
     - zlib1g-dev=1:1.2.11.dfsg-2ubuntu1.5
     - zlib1g=1:1.2.11.dfsg-2ubuntu1.5
     installed-snaps:
-    - core20=2866
-    - core24=1643
+    - core20=3015
+    - core24=2322
     - snapcraft=17614
-    - snapd=27710
+    - snapd=28332
     organize:
       bluetoothd-wrapper: bin/bluetoothd-wrapper
       client-wrapper: bin/client-wrapper
@@ -771,7 +771,7 @@ parts:
     source: bin/
     stage: []
     stage-packages: []
-    uname: 'Linux 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:41:49
+    uname: 'Linux 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16
       UTC 2026 x86_64 x86_64 x86_64 GNU/Linux'
   changelog:
     build-packages: []
@@ -779,7 +779,7 @@ parts:
     - adduser=3.118ubuntu2
     - advancecomp=2.1-2.1ubuntu0.20.04.1
     - apparmor=2.13.3-7ubuntu5.4+esm1
-    - apt=2.0.11
+    - apt=2.0.12+esm1
     - autoconf=2.69-11.1
     - automake=1:1.16.1-4ubuntu6
     - autopoint=0.19.8.1-10build1
@@ -793,18 +793,18 @@ parts:
     - bison=2:3.5.1+dfsg-1
     - bsdutils=1:2.34-0.1ubuntu9.6+esm1
     - build-essential=12.8ubuntu1.1
-    - bzip2=1.0.8-2
-    - ca-certificates=20240203~20.04.1
+    - bzip2=1.0.8-2ubuntu0.1~esm1
+    - ca-certificates=20240203~20.04.2ubuntu0.1~esm4
     - check=0.10.0-3build2
     - coreutils=8.30-3ubuntu2
     - cpp-9=9.4.0-1ubuntu1~20.04.3
     - cpp=4:9.3.0-1ubuntu2
     - dash=0.5.10.2-6
-    - dbus-user-session=1.12.16-2ubuntu2.3
-    - dbus=1.12.16-2ubuntu2.3
+    - dbus-user-session=1.12.16-2ubuntu2.3+esm1
+    - dbus=1.12.16-2ubuntu2.3+esm1
     - debconf=1.5.73
     - debianutils=4.9.1
-    - diffutils=1:3.7-3
+    - diffutils=1:3.7-3ubuntu0.1~esm1
     - dpkg-dev=1.19.7ubuntu3.2
     - dpkg=1.19.7ubuntu3.2
     - e2fsprogs=1.45.5-2ubuntu1.2
@@ -822,39 +822,39 @@ parts:
     - gcc=4:9.3.0-1ubuntu2
     - gir1.2-glib-2.0=1.64.1-1~ubuntu20.04.1
     - gir1.2-ical-3.0=3.0.8-1
-    - git-man=1:2.25.1-1ubuntu3.14+esm5
-    - git=1:2.25.1-1ubuntu3.14+esm5
+    - git-man=1:2.25.1-1ubuntu3.14+esm6
+    - git=1:2.25.1-1ubuntu3.14+esm6
     - gpg-agent=2.2.19-3ubuntu2.5+esm1
     - gpg=2.2.19-3ubuntu2.5+esm1
     - gpgconf=2.2.19-3ubuntu2.5+esm1
     - gpgv=2.2.19-3ubuntu2.5+esm1
     - grep=3.4-1
-    - gzip=1.10-0ubuntu4.1
+    - gzip=1.10-0ubuntu4.1+esm1
     - hostname=3.23
-    - icu-devtools=66.1-2ubuntu2.1
+    - icu-devtools=66.1-2ubuntu2.1+esm1
     - init-system-helpers=1.57
     - init=1.57
     - libacl1=2.2.53-6
     - libapparmor1=2.13.3-7ubuntu5.4+esm1
-    - libapt-pkg6.0=2.0.11
+    - libapt-pkg6.0=2.0.12+esm1
     - libargon2-1=0~20171227-0.2
     - libasan5=9.4.0-1ubuntu1~20.04.3
     - libasn1-8-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libassuan0=2.5.3-7ubuntu2
     - libatomic1=10.5.0-1ubuntu1~20.04.1+esm1
-    - libattr1=1:2.4.48-5
+    - libattr1=1:2.4.48-5ubuntu0.1~esm1
     - libaudit-common=1:2.8.5-2ubuntu6
     - libaudit1=1:2.8.5-2ubuntu6
     - libbinutils=2.34-6ubuntu1.11+esm2
     - libblkid-dev=2.34-0.1ubuntu9.6+esm1
     - libblkid1=2.34-0.1ubuntu9.6+esm1
-    - libbrotli1=1.0.7-6ubuntu0.1
+    - libbrotli1=1.0.7-6ubuntu0.1+esm1
     - libbsd0=0.10.0-1
-    - libbz2-1.0=1.0.8-2
-    - libc-bin=2.31-0ubuntu9.18+esm1
-    - libc-dev-bin=2.31-0ubuntu9.18+esm1
-    - libc6-dev=2.31-0ubuntu9.18+esm1
-    - libc6=2.31-0ubuntu9.18+esm1
+    - libbz2-1.0=1.0.8-2ubuntu0.1~esm1
+    - libc-bin=2.31-0ubuntu9.18+esm2
+    - libc-dev-bin=2.31-0ubuntu9.18+esm2
+    - libc6-dev=2.31-0ubuntu9.18+esm2
+    - libc6=2.31-0ubuntu9.18+esm2
     - libcap-ng-dev=0.7.9-2.1build1
     - libcap-ng0=0.7.9-2.1build1
     - libcap2=1:2.32-1ubuntu0.2+esm1
@@ -866,12 +866,12 @@ parts:
     - libcryptsetup12=2:2.2.2-3ubuntu2.5
     - libctf-nobfd0=2.34-6ubuntu1.11+esm2
     - libctf0=2.34-6ubuntu1.11+esm2
-    - libcurl3-gnutls=7.68.0-1ubuntu2.25+esm6
+    - libcurl3-gnutls=7.68.0-1ubuntu2.25+esm10
     - libdb-dev=1:5.3.21~exp1ubuntu2
     - libdb5.3-dev=5.3.28+dfsg1-0.6ubuntu2
     - libdb5.3=5.3.28+dfsg1-0.6ubuntu2
-    - libdbus-1-3=1.12.16-2ubuntu2.3
-    - libdbus-1-dev=1.12.16-2ubuntu2.3
+    - libdbus-1-3=1.12.16-2ubuntu2.3+esm1
+    - libdbus-1-dev=1.12.16-2ubuntu2.3+esm1
     - libdbus-glib-1-2=0.110-5fakssync1
     - libdbus-glib-1-dev-bin=0.110-5fakssync1
     - libdbus-glib-1-dev=0.110-5fakssync1
@@ -881,7 +881,7 @@ parts:
     - libedit2=3.1-20191231-1
     - libelf1=0.176-1.1ubuntu0.1
     - liberror-perl=0.17029-1
-    - libexpat1=2.2.9-1ubuntu0.8+esm1
+    - libexpat1=2.2.9-1ubuntu0.8+esm4
     - libext2fs2=1.45.5-2ubuntu1.2
     - libfakeroot=1.24-1
     - libfdisk1=2.34-0.1ubuntu9.6+esm1
@@ -895,16 +895,16 @@ parts:
     - libgdbm-compat4=1.18.1-5
     - libgdbm6=1.18.1-5
     - libgirepository-1.0-1=1.64.1-1~ubuntu20.04.1
-    - libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm1
-    - libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm1
+    - libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm2
+    - libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm2
     - libgmp10=2:6.2.0+dfsg-4ubuntu0.1
     - libgnutls30=3.6.13-2ubuntu1.12+esm3
     - libgomp1=10.5.0-1ubuntu1~20.04.1+esm1
     - libgpg-error0=1.37-1
-    - libgssapi-krb5-2=1.17-6ubuntu4.11
+    - libgssapi-krb5-2=1.17-6ubuntu4.11+esm1
     - libgssapi3-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libhcrypto4-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libheimbase1-heimdal=7.7.0+dfsg-1ubuntu1.4
@@ -913,27 +913,27 @@ parts:
     - libhx509-5-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libical-dev=3.0.8-1
     - libical3=3.0.8-1
-    - libicu-dev=66.1-2ubuntu2.1
-    - libicu66=66.1-2ubuntu2.1
+    - libicu-dev=66.1-2ubuntu2.1+esm1
+    - libicu66=66.1-2ubuntu2.1+esm1
     - libidn2-0=2.2.0-2
     - libip4tc2=1.8.4-3ubuntu2.1
     - libisl22=0.22.1-1
     - libitm1=10.5.0-1ubuntu1~20.04.1+esm1
     - libjson-c-dev=0.13.1+dfsg-7ubuntu0.3
     - libjson-c4=0.13.1+dfsg-7ubuntu0.3
-    - libk5crypto3=1.17-6ubuntu4.11
+    - libk5crypto3=1.17-6ubuntu4.11+esm1
     - libkeyutils1=1.6-6ubuntu1.1
     - libkmod2=27-1ubuntu2.1+esm1
     - libkrb5-26-heimdal=7.7.0+dfsg-1ubuntu1.4
-    - libkrb5-3=1.17-6ubuntu4.11
-    - libkrb5support0=1.17-6ubuntu4.11
+    - libkrb5-3=1.17-6ubuntu4.11+esm1
+    - libkrb5support0=1.17-6ubuntu4.11+esm1
     - libldap-2.4-2=2.4.49+dfsg-2ubuntu1.10
     - libldap-common=2.4.49+dfsg-2ubuntu1.10
     - liblockfile-bin=1.16-1.1
     - liblockfile1=1.16-1.1
     - liblsan0=10.5.0-1ubuntu1~20.04.1+esm1
     - liblz4-1=1.9.2-2ubuntu0.20.04.1
-    - liblzma5=5.2.4-1ubuntu1.1+esm1
+    - liblzma5=5.2.4-1ubuntu1.1+esm2
     - liblzo2-2=2.10-2
     - libmagic-mgc=1:5.38-4
     - libmagic1=1:5.38-4
@@ -942,42 +942,42 @@ parts:
     - libmpc3=1.1.0-1
     - libmpdec2=2.4.2-3
     - libmpfr6=4.0.2-1
-    - libncurses-dev=6.2-0ubuntu2.1+esm1
-    - libncurses6=6.2-0ubuntu2.1+esm1
-    - libncursesw6=6.2-0ubuntu2.1+esm1
+    - libncurses-dev=6.2-0ubuntu2.1+esm2
+    - libncurses6=6.2-0ubuntu2.1+esm2
+    - libncursesw6=6.2-0ubuntu2.1+esm2
     - libnettle7=3.5.1+really3.5.1-2ubuntu0.2
     - libnghttp2-14=1.40.0-1ubuntu0.3+esm1
     - libnpth0=1.6-1
-    - libp11-kit0=0.23.20-1ubuntu0.1
-    - libpam-modules-bin=1.3.1-5ubuntu4.7
-    - libpam-modules=1.3.1-5ubuntu4.7
-    - libpam-runtime=1.3.1-5ubuntu4.7
-    - libpam-systemd=245.4-4ubuntu3.24+esm3
-    - libpam0g=1.3.1-5ubuntu4.7
+    - libp11-kit0=0.23.20-1ubuntu0.1+esm1
+    - libpam-modules-bin=1.3.1-5ubuntu4.7+esm2
+    - libpam-modules=1.3.1-5ubuntu4.7+esm2
+    - libpam-runtime=1.3.1-5ubuntu4.7+esm2
+    - libpam-systemd=245.4-4ubuntu3.24+esm8
+    - libpam0g=1.3.1-5ubuntu4.7+esm2
     - libpcre16-3=2:8.39-12ubuntu0.1
-    - libpcre2-16-0=10.34-7ubuntu0.1
-    - libpcre2-32-0=10.34-7ubuntu0.1
-    - libpcre2-8-0=10.34-7ubuntu0.1
-    - libpcre2-dev=10.34-7ubuntu0.1
-    - libpcre2-posix2=10.34-7ubuntu0.1
+    - libpcre2-16-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-32-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-8-0=10.34-7ubuntu0.1+esm1
+    - libpcre2-dev=10.34-7ubuntu0.1+esm1
+    - libpcre2-posix2=10.34-7ubuntu0.1+esm1
     - libpcre3-dev=2:8.39-12ubuntu0.1
     - libpcre32-3=2:8.39-12ubuntu0.1
     - libpcre3=2:8.39-12ubuntu0.1
     - libpcrecpp0v5=2:8.39-12ubuntu0.1
-    - libperl5.30=5.30.0-9ubuntu0.5+esm2
-    - libpng16-16=1.6.37-2ubuntu0.1~esm3
+    - libperl5.30=5.30.0-9ubuntu0.5+esm6
+    - libpng16-16=1.6.37-2ubuntu0.1~esm4
     - libprocps8=2:3.3.16-1ubuntu2.4
     - libpsl5=0.21.0-1ubuntu1
     - libpython3-stdlib=3.8.2-0ubuntu2
-    - libpython3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm6
-    - libpython3.8-stdlib=3.8.10-0ubuntu1~20.04.18+esm6
+    - libpython3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm7
+    - libpython3.8-stdlib=3.8.10-0ubuntu1~20.04.18+esm7
     - libquadmath0=10.5.0-1ubuntu1~20.04.1+esm1
     - libreadline-dev=8.0-4
     - libreadline8=8.0-4
     - libroken18-heimdal=7.7.0+dfsg-1ubuntu1.4
     - librtmp1=2.4+20151223.gitfa8646d.1-2build1
-    - libsasl2-2=2.1.27+dfsg-2ubuntu0.1
-    - libsasl2-modules-db=2.1.27+dfsg-2ubuntu0.1
+    - libsasl2-2=2.1.27+dfsg-2ubuntu0.1+esm2
+    - libsasl2-modules-db=2.1.27+dfsg-2ubuntu0.1+esm2
     - libseccomp2=2.5.1-1ubuntu1~20.04.2
     - libselinux1-dev=3.0-1build2
     - libselinux1=3.0-1build2
@@ -987,31 +987,31 @@ parts:
     - libsepol1=3.0-1ubuntu0.1
     - libsigsegv2=2.12-2
     - libsmartcols1=2.34-0.1ubuntu9.6+esm1
-    - libsqlite3-0=3.31.1-4ubuntu0.7+esm1
+    - libsqlite3-0=3.31.1-4ubuntu0.7+esm2
     - libsquashfuse0=0.1.103-2
     - libss2=1.45.5-2ubuntu1.2
-    - libssh-4=0.9.3-2ubuntu2.5+esm4
-    - libssl1.1=1.1.1f-1ubuntu2.24+esm4
+    - libssh-4=0.9.3-2ubuntu2.5+esm5
+    - libssl1.1=1.1.1f-1ubuntu2.24+esm6
     - libstdc++-9-dev=9.4.0-1ubuntu1~20.04.3
     - libstdc++6=10.5.0-1ubuntu1~20.04.1+esm1
     - libsubunit-dev=1.4.0-0ubuntu1
     - libsubunit0=1.4.0-0ubuntu1
-    - libsystemd0=245.4-4ubuntu3.24+esm3
+    - libsystemd0=245.4-4ubuntu3.24+esm8
     - libtasn1-6=4.16.0-2ubuntu0.1+esm1
-    - libtinfo6=6.2-0ubuntu2.1+esm1
+    - libtinfo6=6.2-0ubuntu2.1+esm2
     - libtool=2.4.6-14
     - libtsan0=10.5.0-1ubuntu1~20.04.1+esm1
     - libubsan1=10.5.0-1ubuntu1~20.04.1+esm1
-    - libudev-dev=245.4-4ubuntu3.24+esm3
-    - libudev1=245.4-4ubuntu3.24+esm3
+    - libudev-dev=245.4-4ubuntu3.24+esm8
+    - libudev1=245.4-4ubuntu3.24+esm8
     - libunistring2=0.9.10-2
     - libuuid1=2.34-0.1ubuntu9.6+esm1
     - libwind0-heimdal=7.7.0+dfsg-1ubuntu1.4
     - libwrap0=7.6.q-30
     - libzstd1=1.4.4+dfsg-3ubuntu0.1
-    - linux-libc-dev=5.4.0-234.254
+    - linux-libc-dev=5.4.0-247.267
     - lockfile-progs=0.1.18
-    - login=1:4.8.1-1ubuntu5.20.04.5
+    - login=1:4.8.1-1ubuntu5.20.04.5+esm1
     - logsave=1.45.5-2ubuntu1.2
     - lsb-base=11.1.0ubuntu2
     - m4=1.4.18-4
@@ -1019,16 +1019,16 @@ parts:
     - mawk=1.3.4.20200120-2
     - mime-support=3.64ubuntu1
     - mount=2.34-0.1ubuntu9.6+esm1
-    - ncurses-base=6.2-0ubuntu2.1+esm1
-    - ncurses-bin=6.2-0ubuntu2.1+esm1
-    - openssh-client=1:8.2p1-4ubuntu0.13+esm1
-    - openssl=1.1.1f-1ubuntu2.24+esm4
+    - ncurses-base=6.2-0ubuntu2.1+esm2
+    - ncurses-bin=6.2-0ubuntu2.1+esm2
+    - openssh-client=1:8.2p1-4ubuntu0.13+esm4
+    - openssl=1.1.1f-1ubuntu2.24+esm6
     - optipng=0.7.7-1
-    - passwd=1:4.8.1-1ubuntu5.20.04.5
+    - passwd=1:4.8.1-1ubuntu5.20.04.5+esm1
     - patch=2.7.6-6
-    - perl-base=5.30.0-9ubuntu0.5+esm2
-    - perl-modules-5.30=5.30.0-9ubuntu0.5+esm2
-    - perl=5.30.0-9ubuntu0.5+esm2
+    - perl-base=5.30.0-9ubuntu0.5+esm6
+    - perl-modules-5.30=5.30.0-9ubuntu0.5+esm6
+    - perl=5.30.0-9ubuntu0.5+esm6
     - pinentry-curses=1.1.0-3build1
     - pkg-config=0.29.1-0ubuntu4
     - pkgbinarymangler=144.20.04.0
@@ -1037,8 +1037,8 @@ parts:
     - python3-distutils=3.8.10-0ubuntu1~20.04
     - python3-lib2to3=3.8.10-0ubuntu1~20.04
     - python3-minimal=3.8.2-0ubuntu2
-    - python3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm6
-    - python3.8=3.8.10-0ubuntu1~20.04.18+esm6
+    - python3.8-minimal=3.8.10-0ubuntu1~20.04.18+esm7
+    - python3.8=3.8.10-0ubuntu1~20.04.18+esm7
     - python3=3.8.2-0ubuntu2
     - readline-common=8.0-4
     - sed=4.7-1ubuntu0.1~esm1
@@ -1047,25 +1047,25 @@ parts:
     - socat=1.7.3.3-2
     - squashfs-tools=1:4.4-1ubuntu0.3
     - squashfuse=0.1.103-2
-    - sudo=1.8.31-1ubuntu1.5+esm1
-    - systemd-sysv=245.4-4ubuntu3.24+esm3
-    - systemd-timesyncd=245.4-4ubuntu3.24+esm3
-    - systemd=245.4-4ubuntu3.24+esm3
+    - sudo=1.8.31-1ubuntu1.5+esm2
+    - systemd-sysv=245.4-4ubuntu3.24+esm8
+    - systemd-timesyncd=245.4-4ubuntu3.24+esm8
+    - systemd=245.4-4ubuntu3.24+esm8
     - sysvinit-utils=2.96-2.1ubuntu1
     - tar=1.30+dfsg-7ubuntu0.20.04.4+esm3
-    - tzdata=2026c-0ubuntu0.20.04+esm1
+    - tzdata=2026e-0ubuntu0.20.04+esm1
     - ubuntu-keyring=2020.02.11.4
-    - udev=245.4-4ubuntu3.24+esm3
+    - udev=245.4-4ubuntu3.24+esm8
     - util-linux=2.34-0.1ubuntu9.6+esm1
     - uuid-dev=2.34-0.1ubuntu9.6+esm1
-    - xz-utils=5.2.4-1ubuntu1.1+esm1
+    - xz-utils=5.2.4-1ubuntu1.1+esm2
     - zlib1g-dev=1:1.2.11.dfsg-2ubuntu1.5
     - zlib1g=1:1.2.11.dfsg-2ubuntu1.5
     installed-snaps:
-    - core20=2866
-    - core24=1643
+    - core20=3015
+    - core24=2322
     - snapcraft=17614
-    - snapd=27710
+    - snapd=28332
     organize:
       ChangeLog: snap/ChangeLog
     override-build: 'cp "/build/bluez-snap-20"/ChangeLog "$SNAPCRAFT_PART_INSTALL"
@@ -1075,7 +1075,7 @@ parts:
     prime: []
     stage: []
     stage-packages: []
-    uname: 'Linux 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:41:49
+    uname: 'Linux 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16
       UTC 2026 x86_64 x86_64 x86_64 GNU/Linux'
   stack-snaps-tools:
     build-packages:
@@ -1083,10 +1083,10 @@ parts:
     - git
     installed-packages: []
     installed-snaps:
-    - core20=2866
-    - core24=1643
+    - core20=3015
+    - core24=2322
     - snapcraft=17614
-    - snapd=27710
+    - snapd=28332
     override-build: |
       set -ex
       find "$SNAPCRAFT_PART_INSTALL"/ -type f,l \
@@ -1103,22 +1103,22 @@ parts:
     source: https://git.launchpad.net/~snappy-hwe-team/snappy-hwe-snaps/+git/stack-snaps-tools
     source-branch: ''
     source-checksum: ''
-    source-commit: 471d31a6aa15e9e34559e4722ab6a1eae3e64395
+    source-commit: 94150e6a170d65d0a6817e69cd68ef0daf0bf006
     source-tag: ''
     source-type: git
     stage: []
     stage-packages:
-    - bluez-hcidump=5.53-0ubuntu3.9
-    - bluez-obexd=5.53-0ubuntu3.9
-    - bluez=5.53-0ubuntu3.9
+    - bluez-hcidump=5.53-0ubuntu3.9+esm2
+    - bluez-obexd=5.53-0ubuntu3.9+esm2
+    - bluez=5.53-0ubuntu3.9+esm2
     - libical3=3.0.8-1
-    - libicu66=66.1-2ubuntu2.1
-    uname: 'Linux 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:41:49
+    - libicu66=66.1-2ubuntu2.1+esm1
+    uname: 'Linux 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16
       UTC 2026 x86_64 x86_64 x86_64 GNU/Linux'
 architectures:
 - amd64
 image-info:
-  build_url: https://launchpad.net/~snappy-hwe-team/+snap/bluez-snap-20/+build/3258128
+  build_url: https://launchpad.net/~snappy-hwe-team/+snap/bluez-snap-20/+build/3379518
 build-packages:
 - autoconf=2.69-11.1
 - automake=1:1.16.1-4ubuntu6
@@ -1130,37 +1130,37 @@ build-packages:
 - flex=2.6.4-6.2
 - gir1.2-glib-2.0=1.64.1-1~ubuntu20.04.1
 - gir1.2-ical-3.0=3.0.8-1
-- icu-devtools=66.1-2ubuntu2.1
+- icu-devtools=66.1-2ubuntu2.1+esm1
 - libblkid-dev=2.34-0.1ubuntu9.6+esm1
 - libcap-ng-dev=0.7.9-2.1build1
 - libdb-dev=1:5.3.21~exp1ubuntu2
 - libdb5.3-dev=5.3.28+dfsg1-0.6ubuntu2
-- libdbus-1-dev=1.12.16-2ubuntu2.3
+- libdbus-1-dev=1.12.16-2ubuntu2.3+esm1
 - libdbus-glib-1-2=0.110-5fakssync1
 - libdbus-glib-1-dev-bin=0.110-5fakssync1
 - libdbus-glib-1-dev=0.110-5fakssync1
 - libelf1=0.176-1.1ubuntu0.1
 - libffi-dev=3.3-4
 - libgirepository-1.0-1=1.64.1-1~ubuntu20.04.1
-- libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm1
-- libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm1
-- libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm1
-- libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm1
-- libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm1
+- libglib2.0-0=2.64.6-1~ubuntu20.04.9+esm2
+- libglib2.0-bin=2.64.6-1~ubuntu20.04.9+esm2
+- libglib2.0-data=2.64.6-1~ubuntu20.04.9+esm2
+- libglib2.0-dev-bin=2.64.6-1~ubuntu20.04.9+esm2
+- libglib2.0-dev=2.64.6-1~ubuntu20.04.9+esm2
 - libical-dev=3.0.8-1
 - libical3=3.0.8-1
-- libicu-dev=66.1-2ubuntu2.1
-- libicu66=66.1-2ubuntu2.1
+- libicu-dev=66.1-2ubuntu2.1+esm1
+- libicu66=66.1-2ubuntu2.1+esm1
 - libjson-c-dev=0.13.1+dfsg-7ubuntu0.3
 - libmagic-mgc=1:5.38-4
 - libmagic1=1:5.38-4
 - libmount-dev=2.34-0.1ubuntu9.6+esm1
-- libncurses-dev=6.2-0ubuntu2.1+esm1
+- libncurses-dev=6.2-0ubuntu2.1+esm2
 - libpcre16-3=2:8.39-12ubuntu0.1
-- libpcre2-16-0=10.34-7ubuntu0.1
-- libpcre2-32-0=10.34-7ubuntu0.1
-- libpcre2-dev=10.34-7ubuntu0.1
-- libpcre2-posix2=10.34-7ubuntu0.1
+- libpcre2-16-0=10.34-7ubuntu0.1+esm1
+- libpcre2-32-0=10.34-7ubuntu0.1+esm1
+- libpcre2-dev=10.34-7ubuntu0.1+esm1
+- libpcre2-posix2=10.34-7ubuntu0.1+esm1
 - libpcre3-dev=2:8.39-12ubuntu0.1
 - libpcre32-3=2:8.39-12ubuntu0.1
 - libpcrecpp0v5=2:8.39-12ubuntu0.1
@@ -1171,7 +1171,7 @@ build-packages:
 - libsubunit-dev=1.4.0-0ubuntu1
 - libsubunit0=1.4.0-0ubuntu1
 - libtool=2.4.6-14
-- libudev-dev=245.4-4ubuntu3.24+esm3
+- libudev-dev=245.4-4ubuntu3.24+esm8
 - m4=1.4.18-4
 - pkg-config=0.29.1-0ubuntu4
 - python3-distutils=3.8.10-0ubuntu1~20.04
@@ -1179,8 +1179,8 @@ build-packages:
 - uuid-dev=2.34-0.1ubuntu9.6+esm1
 - zlib1g-dev=1:1.2.11.dfsg-2ubuntu1.5
 build-snaps:
-- core20=2866
+- core20=3015
 primed-stage-packages:
-- bluez-hcidump=5.53-0ubuntu3.9
-- bluez-obexd=5.53-0ubuntu3.9
-- bluez=5.53-0ubuntu3.9
+- bluez-hcidump=5.53-0ubuntu3.9+esm2
+- bluez-obexd=5.53-0ubuntu3.9+esm2
+- bluez=5.53-0ubuntu3.9+esm2
