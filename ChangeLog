@@ -1,3 +1,49 @@
+2026-12-09 bluez 5.64-8
+
+  [ Meulengracht <the_meulengracht@hotmail.com> ]
+  * github: add reposcan security scan workflow
+    Merge pull request #38 from PedroMondadori/ci-reposcan
+
+  [ Changes in primed packages ]
+  
+  bluez, bluez-hcidump (built from bluez) updated from 5.64-0ubuntu1.4 to 5.64-0ubuntu1.6:
+  
+    bluez (5.64-0ubuntu1.6) jammy-security; urgency=medium
+  
+      * SECURITY REGRESSION: loading of cached A2DP remote SEPs broken by the
+        CVE-2026-19774 fix (LP: #2170509)
+        - debian/patches/regression-a2dp-sep-cache.patch: a2dp: Fix loading of
+          remote SEP from cache in profiles/audio/a2dp.c.
+  
+     -- Allen Huang <allen.huang@canonical.com>  Tue, 13 Oct 2026 11:28:04 +0100
+  
+    bluez (5.64-0ubuntu1.5) jammy-security; urgency=medium
+  
+      * SECURITY UPDATE: stack-based buffer overflow
+        - debian/patches/CVE-2026-19774.patch: a2dp: Fix handling of codec
+          capability storage in profiles/audio/a2dp.c.
+        - CVE-2026-19774
+      * SECURITY UPDATE: out-of-bounds read
+        - debian/patches/CVE-2026-75032_1.patch: avrcp: Fix Out-of-Bounds Read in
+          AVRCP GetFolderItems parsing in profiles/audio/avrcp.c.
+        - debian/patches/CVE-2026-75032_2.patch: avrcp: Fix media/folder name not
+          being set in profiles/audio/avrcp.c.
+        - CVE-2026-75032
+      * SECURITY UPDATE: type confusion
+        - debian/patches/CVE-2026-80185.patch: sdp-xml: Fix crash caused by type
+          confusion when parsing crafted SDP XML in src/sdp-xml.c.
+        - CVE-2026-80185
+      * SECURITY UPDATE: stack-based buffer overflow
+        - debian/patches/CVE-2026-80186.patch: eir: Fix stack buffer overflow when
+          parsing the remote name in src/eir.c.
+        - CVE-2026-80186
+      * SECURITY UPDATE: out-of-bounds access
+        - debian/patches/CVE-2026-85218.patch: avrcp: Fix out-of-bounds parsing of
+          ListPlayerAttributes response in profiles/audio/avrcp.c.
+        - CVE-2026-85218
+  
+     -- Allen Huang <allen.huang@canonical.com>  Wed, 07 Oct 2026 21:29:46 +0100
+  
 2025-03-14 bluez 5.64-7
 
   [ Changes in primed packages ]
