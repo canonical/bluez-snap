@@ -1,9 +1,9 @@
-snapcraft-version: 8.7.2
-snapcraft-started-at: '2025-03-14T17:55:06.556260Z'
+snapcraft-version: 9.3.0
+snapcraft-started-at: '2026-12-09T08:19:05.460723Z'
 snapcraft-os-release-id: ubuntu
 snapcraft-os-release-version-id: '22.04'
 name: bluez
-version: 5.64-7
+version: 5.64-8
 summary: Bluetooth tools and daemons
 description: |
   This package contains tools and system daemons for using Bluetooth
@@ -101,8 +101,8 @@ parts:
     - git
     - python3-docutils
     stage-packages:
-    - bluez-hcidump=5.64-0ubuntu1.4
-    - bluez=5.64-0ubuntu1.4
+    - bluez-hcidump=5.64-0ubuntu1.6
+    - bluez=5.64-0ubuntu1.6
     override-build: |
       set -ex
       find "$CRAFT_PART_INSTALL"/ -type f,l \
@@ -174,9 +174,9 @@ parts:
 architectures:
 - arm64
 image-info:
-  build_url: https://launchpad.net/~snappy-hwe-team/+snap/bluez-snap-22/+build/2752376
+  build_url: https://launchpad.net/~snappy-hwe-team/+snap/bluez-snap-22/+build/3380606
 build-packages: []
 build-snaps: []
 primed-stage-packages:
-- bluez-hcidump=5.64-0ubuntu1.4
-- bluez=5.64-0ubuntu1.4
+- bluez-hcidump=5.64-0ubuntu1.6
+- bluez=5.64-0ubuntu1.6
