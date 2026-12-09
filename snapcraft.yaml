@@ -1,5 +1,5 @@
 name: bluez
-version: 5.64-8-dev
+version: 5.64-8
 type: app
 summary: Bluetooth tools and daemons
 description: |
