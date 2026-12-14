@@ -1,9 +1,9 @@
-snapcraft-version: 8.14.5.post106
-snapcraft-started-at: '2026-04-27T19:02:33.726201Z'
+snapcraft-version: 9.3.0.post15
+snapcraft-started-at: '2026-12-14T08:24:42.423244Z'
 snapcraft-os-release-id: ubuntu
 snapcraft-os-release-version-id: '26.04'
 name: bluez
-version: 5.85-4
+version: 5.85-5
 summary: Bluetooth tools and daemons
 description: |
   This package contains tools and system daemons for using Bluetooth
@@ -101,10 +101,10 @@ parts:
     - git
     - python3-docutils
     stage-packages:
-    - bluez-hcidump=5.85-4
-    - bluez=5.85-4
-    - libasound2-data=1.2.15.3-1ubuntu1
-    - libasound2t64=1.2.15.3-1ubuntu1
+    - bluez-hcidump=5.85-4ubuntu0.5
+    - bluez=5.85-4ubuntu0.5
+    - libasound2-data=1.2.15.3-1ubuntu1.3
+    - libasound2t64=1.2.15.3-1ubuntu1.3
     - libdw1t64=0.194-4
     override-build: |
       set -ex
@@ -124,7 +124,7 @@ parts:
     plugin: autotools
     source: https://git.launchpad.net/ubuntu/+source/bluez
     source-type: git
-    source-branch: applied/ubuntu/resolute
+    source-branch: applied/ubuntu/resolute-updates
     autotools-configure-parameters:
     - --prefix=/usr
     - --libexec=/usr/lib/
@@ -179,9 +179,9 @@ parts:
 architectures:
 - amd64
 image-info:
-  build_url: https://launchpad.net/~snappy-hwe-team/+snap/bluez-snap-26/+build/3134494
+  build_url: https://launchpad.net/~snappy-hwe-team/+snap/bluez-snap-26/+build/3386636
 build-packages: []
 build-snaps: []
 primed-stage-packages:
-- bluez-hcidump=5.85-4
-- bluez=5.85-4
+- bluez-hcidump=5.85-4ubuntu0.5
+- bluez=5.85-4ubuntu0.5
