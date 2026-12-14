@@ -1,3 +1,82 @@
+2026-12-14 bluez 5.85-5
+
+  [ Meulengracht <the_meulengracht@hotmail.com> ]
+  * snapcraft: switch to -updates pocket
+    Merge pull request #40 from canonical/fix/snap26-resolute-updates-pocket
+
+  [ Philip Meulengracht <the_meulengracht@hotmail.com> ]
+  * spread.yaml: updates for core26
+    Merge pull request #26 from mpuricx/openstack-dev
+
+  [ Changes in primed packages ]
+  
+  bluez, bluez-hcidump (built from bluez) updated from 5.85-4 to 5.85-4ubuntu0.5:
+  
+    bluez (5.85-4ubuntu0.5) resolute; urgency=medium
+  
+      * mpris-proxy segfault during OBEX file transfer (LP: #2172906)
+        - debian/patches/mpris-proxy-fix-possible-crash.patch
+  
+     -- Kai-Chuan Hsieh <kaichuan.hsieh@canonical.com>  Wed, 04 Nov 2026 16:58:28 +0800
+  
+    bluez (5.85-4ubuntu0.4) resolute-security; urgency=medium
+  
+      * SECURITY REGRESSION: loading of cached A2DP remote SEPs broken by the
+        CVE-2026-19774 fix (LP: #2170509)
+        - debian/patches/regression-a2dp-sep-cache.patch: a2dp: Fix loading of
+          remote SEP from cache in profiles/audio/a2dp.c.
+  
+     -- Allen Huang <allen.huang@canonical.com>  Tue, 13 Oct 2026 11:27:57 +0100
+  
+    bluez (5.85-4ubuntu0.3) resolute-security; urgency=medium
+  
+      * SECURITY UPDATE: stack-based buffer overflow
+        - debian/patches/CVE-2026-19774.patch: a2dp: Fix handling of codec
+          capability storage in profiles/audio/a2dp.c.
+        - CVE-2026-19774
+      * SECURITY UPDATE: out-of-bounds read
+        - debian/patches/CVE-2026-75032_1.patch: avrcp: Fix Out-of-Bounds Read in
+          AVRCP GetFolderItems parsing in profiles/audio/avrcp.c.
+        - debian/patches/CVE-2026-75032_2.patch: avrcp: Fix media/folder name not
+          being set in profiles/audio/avrcp.c.
+        - CVE-2026-75032
+      * SECURITY UPDATE: type confusion
+        - debian/patches/CVE-2026-80185.patch: sdp-xml: Fix crash caused by type
+          confusion when parsing crafted SDP XML in src/sdp-xml.c.
+        - CVE-2026-80185
+      * SECURITY UPDATE: stack-based buffer overflow
+        - debian/patches/CVE-2026-80186.patch: eir: Fix stack buffer overflow when
+          parsing the remote name in src/eir.c.
+        - CVE-2026-80186
+      * SECURITY UPDATE: out-of-bounds access
+        - debian/patches/CVE-2026-85218.patch: avrcp: Fix out-of-bounds parsing of
+          ListPlayerAttributes response in profiles/audio/avrcp.c.
+        - CVE-2026-85218
+  
+     -- Allen Huang <allen.huang@canonical.com>  Wed, 07 Oct 2026 21:28:40 +0100
+  
+    bluez (5.85-4ubuntu0.2) resolute; urgency=medium
+  
+      [ Balachandra Bhat ]
+      * Add patches cherry-picked from upstream:
+        - profile: Set L2CAP IMTU for OBEX profile listeners (LP: #2163625)
+        - obexd: fix PBAP PullPhoneBook failure with ebook backend (LP: #2164618)
+        - advertising: Fix sending extra bytes with MGMT_OP_ADD_EXT_ADV_DATA
+          (LP: #2164626)
+        - gatt-client: Fix use-after-free caused by reentrant client teardown
+          (LP: #2164630)
+  
+     -- Daniel van Vugt <daniel.van.vugt@canonical.com>  Thu, 27 Aug 2026 18:03:09 +0800
+  
+    bluez (5.85-4ubuntu0.1) resolute; urgency=medium
+  
+      [ Balachandra Bhat ]
+      * d/patches: fix GATT cache DB Hash not updated on service add (LP: #2156411)
+      * d/control: update maintainer for Ubuntu
+      * d/patches: fix AVRCP volume control broken when AVRCP connects before AVDTP (LP: #2156488)
+  
+     -- Daniel van Vugt <daniel.van.vugt@canonical.com>  Mon, 22 Jun 2026 17:52:31 +0800
+  
 2026-04-27 bluez 5.85-4
 
   [ alfonsosanchezbeato <alfonso.sanchez-beato@canonical.com> ]
