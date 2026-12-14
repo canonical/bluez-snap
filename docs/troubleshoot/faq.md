@@ -91,3 +91,18 @@ Attempting to connect to 90:7F:61:11:44:C8
 Connection successful
 [ThinkPad Compact Bluetooth Keyboard with TrackPoint]#
 ```
+
+## How do I disable ReverseServiceDiscovery?
+
+BlueZ by default performs service discovery on incoming connections, which can
+cause unwanted pairing attempts or disconnects with some peers (for example a
+phone app connecting to a headless GATT server). The snap exposes the
+`reverse-service-discovery` option to set `ReverseServiceDiscovery` in
+BlueZ's `main.conf`:
+
+```
+$ sudo snap set bluez reverse-service-discovery=false
+$ sudo snap restart bluez
+```
+
+Valid values are `true` and `false`. Unsetting the option and restarting the snap (`sudo snap unset bluez reverse-service-discovery` followed by `sudo snap restart bluez`) restores the BlueZ default.
